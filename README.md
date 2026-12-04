@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 Interested in learning new skills<br>✨ Interested in AI and developing RESTful APIs<br>🐍 Python Backend Developer<br>🤝 Always here to help
+🔭 Interested in learning new skills<br>✨ Interested in AI and developing RESTful APIs<br>🐍 Software Engineer<br>🤝 Always here to help
 
 
 ## 🌐 Socials:
